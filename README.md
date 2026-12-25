@@ -2,7 +2,7 @@
 
 ![The Executed](img/poster.jpg)
 
-**[Install with Deadlock Mod Manager](https://parsifal000777.github.io/the-executed-seven/)** or [download the zip](https://github.com/Parsifal000777/the-executed-seven/releases/download/v1.0/seven_the_executed.zip)
+**[Download the zip](https://github.com/Parsifal000777/the-executed-seven/releases/download/v1.0/seven_the_executed.zip)** or see the [mod page](https://parsifal000777.github.io/the-executed-seven/) for install steps
 
 - New skeleton model, broken floating disc, three sparking cables on his back
 - Railgun with its own sounds

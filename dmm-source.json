@@ -4,7 +4,9 @@
   "sourceId": "parsifal-mods",
   "name": "Parsifal mods",
   "gameId": "deadlock",
-  "description": "Deadlock skins by Parsifal000777, made with AI assistance.",
+  "description": "The Executed, a full Seven skin: skeleton model, railgun, ability effects, sounds and portraits. Made with an AI assistant.",
+  "iconUrl": "https://parsifal000777.github.io/the-executed-seven/img/card.jpg",
+  "homepageUrl": "https://parsifal000777.github.io/the-executed-seven/",
   "catalog": {
     "kind": "static",
     "indexUrl": "./catalog.json"
