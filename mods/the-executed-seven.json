@@ -1,0 +1,50 @@
+{
+  "id": "the-executed-seven",
+  "title": "The Executed - Seven",
+  "availability": "available",
+  "isNsfw": false,
+  "description": "**The Executed** turns Seven into the ghost of a man who died in the electric chair: a burning skeleton in a rusted iron harness, prisoner number 4279.\n\n- New model, broken floating disc, three sparking cables on his back\n- Railgun instead of the original rifle\n- Lightning Ball as a plasma globe, Static Charge as a full dome with the actual stun radius, ghost fire during Storm Cloud\n- Singing Tesla coil sounds and an original electronic track on the ultimate\n- New portraits, weapon picture and ability icons\n\nClient side only: other players do not see it. Contains flashing lights.\n\nConcept choice, art direction and testing by Parsifal000777. Model, textures, effects, sounds and text were made with an AI assistant, Claude by Anthropic. Based on Valve's own Seven files.",
+  "descriptionFormat": "markdown",
+  "author": "Parsifal000777",
+  "hero": "seven",
+  "contentType": "skins",
+  "tags": [
+    "seven",
+    "skeleton",
+    "railgun",
+    "ai-assisted"
+  ],
+  "images": [
+    "https://parsifal000777.github.io/the-executed-seven/img/card.jpg",
+    "https://parsifal000777.github.io/the-executed-seven/img/poster.jpg",
+    "https://parsifal000777.github.io/the-executed-seven/img/4_ball.jpg",
+    "https://parsifal000777.github.io/the-executed-seven/img/5_dome.jpg",
+    "https://parsifal000777.github.io/the-executed-seven/img/1_front.jpg",
+    "https://parsifal000777.github.io/the-executed-seven/img/2_back.jpg",
+    "https://parsifal000777.github.io/the-executed-seven/img/7_ult.jpg"
+  ],
+  "updatedAt": "2026-12-25T21:40:34Z",
+  "release": {
+    "id": "1.0",
+    "contentRevision": "a59344a63b7766bc",
+    "version": "1.0",
+    "publishedAt": "2026-12-25T21:40:34Z",
+    "artifacts": [
+      {
+        "id": "main",
+        "filename": "seven_the_executed.zip",
+        "format": "zip",
+        "download": {
+          "url": "https://github.com/Parsifal000777/the-executed-seven/releases/download/v1.0/seven_the_executed.zip"
+        },
+        "size": 62088779,
+        "hashes": {
+          "sha256": "a59344a63b7766bc00d11af1b8b95464621d1e3da6bd176ae7b0e822ea3758f0"
+        }
+      }
+    ],
+    "installation": {
+      "mode": "manual"
+    }
+  }
+}
