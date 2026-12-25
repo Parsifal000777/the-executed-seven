@@ -1,2 +1,15 @@
-# the-executed-seven
-The Executed: a full Seven skin for Deadlock (made with AI assistance)
+# The Executed: a Seven skin for Deadlock
+
+![The Executed](img/poster.jpg)
+
+**[Install with Deadlock Mod Manager](https://parsifal000777.github.io/the-executed-seven/)** or [download the zip](https://github.com/Parsifal000777/the-executed-seven/releases/download/v1.0/seven_the_executed.zip)
+
+- New skeleton model, broken floating disc, three sparking cables on his back
+- Railgun with its own sounds
+- Lightning Ball: plasma globe. Static Charge: a full dome with the actual stun radius. Storm Cloud: ghost fire
+- Singing Tesla coil sounds and an original electronic track on the ultimate
+- New portraits, weapon picture and ability icons
+
+Client side only: other players do not see it. Contains flashing lights.
+
+Made with AI: the model, textures, effects, sounds and text were made with an AI assistant (Claude by Anthropic). I chose the concept, directed the look and tested it in the game. Based on Valve's own Seven files.
