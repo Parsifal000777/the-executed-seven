@@ -3,7 +3,7 @@
   "title": "The Executed - Seven",
   "availability": "available",
   "isNsfw": false,
-  "description": "**The Executed** turns Seven into the ghost of a man who died in the electric chair: a burning skeleton in a rusted iron harness, prisoner number 4279.\n\n- New model, broken floating disc, three sparking cables on his back\n- Railgun instead of the original rifle\n- Lightning Ball as a plasma globe, Static Charge as a full dome with the actual stun radius, ghost fire during Storm Cloud\n- Singing Tesla coil sounds and an original electronic track on the ultimate\n- New portraits, weapon picture and ability icons\n\n**New in 2.4**\n\n- New Storm Cloud: a lightning strike at the start, a common discharge at the end, strikes at the edge of the zone, white-hot colour with red sparks\n- The track on the ultimate now plays for as long as the ultimate lasts\n- Hand-drawn style portraits and icons, calmer in brightness\n- More effects on the body, reworked textures and fixed bones on the back\n\nClient side only: other players do not see it. Contains flashing lights.\n\nConcept choice, art direction and testing by Parsifal000777. Model, textures, effects, sounds and text were made with an AI assistant, Claude by Anthropic. Based on Valve's own Seven files.",
+  "description": "**The Executed** turns Seven into the ghost of a man who died in the electric chair: a burning skeleton in a rusted iron harness, prisoner number 4279.\n\n- New model, broken floating disc, three sparking cables on his back\n- Railgun instead of the original rifle\n- Lightning Ball as a plasma globe, Static Charge as a full dome with the actual stun radius, ghost fire during Storm Cloud\n- Singing Tesla coil sounds and an original electronic track on the ultimate\n- New portraits, weapon picture and ability icons\n\n**New in 2.5**\n\n- Fixed a flickering white rectangle on the railgun seen from a distance\n- New Storm Cloud: a lightning strike at the start, a common discharge at the end, strikes at the edge of the zone, white-hot colour with red sparks\n- The track on the ultimate now plays for as long as the ultimate lasts\n- Hand-drawn style portraits and icons, calmer in brightness\n- More effects on the body, reworked textures and fixed bones on the back\n\nClient side only: other players do not see it. Contains flashing lights.\n\nConcept choice, art direction and testing by Parsifal000777. Model, textures, effects, sounds and text were made with an AI assistant, Claude by Anthropic. Based on Valve's own Seven files.",
   "descriptionFormat": "markdown",
   "author": "Parsifal000777",
   "hero": "seven",
@@ -23,23 +23,23 @@
     "https://parsifal000777.github.io/the-executed-seven/img/2_back.jpg",
     "https://parsifal000777.github.io/the-executed-seven/img/7_ult.jpg"
   ],
-  "updatedAt": "2026-12-26T12:30:51Z",
+  "updatedAt": "2026-12-26T18:37:34Z",
   "release": {
-    "id": "2.4",
-    "contentRevision": "dd5083313d5227ed",
-    "version": "2.4",
-    "publishedAt": "2026-12-26T12:30:51Z",
+    "id": "2.5",
+    "contentRevision": "06f800eb212cf29d",
+    "version": "2.5",
+    "publishedAt": "2026-12-26T18:37:34Z",
     "artifacts": [
       {
         "id": "main",
         "filename": "seven_the_executed.zip",
         "format": "zip",
         "download": {
-          "url": "https://github.com/Parsifal000777/the-executed-seven/releases/download/v2.4/seven_the_executed.zip"
+          "url": "https://github.com/Parsifal000777/the-executed-seven/releases/download/v2.5/seven_the_executed.zip"
         },
-        "size": 65357168,
+        "size": 65399150,
         "hashes": {
-          "sha256": "dd5083313d5227ed8790091a5a041b83edbbe93c7218720f8781249d6c500310"
+          "sha256": "06f800eb212cf29d1f6ccc59e9a548faf0c1a79b1084ac41fc926359bc5e89c1"
         }
       }
     ],
