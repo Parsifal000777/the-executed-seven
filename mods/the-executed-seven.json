@@ -3,7 +3,7 @@
   "title": "The Executed - Seven",
   "availability": "available",
   "isNsfw": false,
-  "description": "**The Executed** turns Seven into the ghost of a man who died in the electric chair: a burning skeleton in a rusted iron harness, prisoner number 4279.\n\n- New model, broken floating disc, three sparking cables on his back\n- Railgun instead of the original rifle\n- Lightning Ball as a plasma globe, Static Charge as a full dome with the actual stun radius, ghost fire during Storm Cloud\n- Singing Tesla coil sounds and an original electronic track on the ultimate\n- New portraits, weapon picture and ability icons\n\nClient side only: other players do not see it. Contains flashing lights.\n\nConcept choice, art direction and testing by Parsifal000777. Model, textures, effects, sounds and text were made with an AI assistant, Claude by Anthropic. Based on Valve's own Seven files.",
+  "description": "**The Executed** turns Seven into the ghost of a man who died in the electric chair: a burning skeleton in a rusted iron harness, prisoner number 4279.\n\n- New model, broken floating disc, three sparking cables on his back\n- Railgun instead of the original rifle\n- Lightning Ball as a plasma globe, Static Charge as a full dome with the actual stun radius, ghost fire during Storm Cloud\n- Singing Tesla coil sounds and an original electronic track on the ultimate\n- New portraits, weapon picture and ability icons\n\n**New in 2.4**\n\n- New Storm Cloud: a lightning strike at the start, a common discharge at the end, strikes at the edge of the zone, white-hot colour with red sparks\n- The track on the ultimate now plays for as long as the ultimate lasts\n- Hand-drawn style portraits and icons, calmer in brightness\n- More effects on the body, reworked textures and fixed bones on the back\n\nClient side only: other players do not see it. Contains flashing lights.\n\nConcept choice, art direction and testing by Parsifal000777. Model, textures, effects, sounds and text were made with an AI assistant, Claude by Anthropic. Based on Valve's own Seven files.",
   "descriptionFormat": "markdown",
   "author": "Parsifal000777",
   "hero": "seven",
@@ -23,23 +23,23 @@
     "https://parsifal000777.github.io/the-executed-seven/img/2_back.jpg",
     "https://parsifal000777.github.io/the-executed-seven/img/7_ult.jpg"
   ],
-  "updatedAt": "2026-12-25T21:40:34Z",
+  "updatedAt": "2026-12-26T12:30:51Z",
   "release": {
-    "id": "1.0",
-    "contentRevision": "a59344a63b7766bc",
-    "version": "1.0",
-    "publishedAt": "2026-12-25T21:40:34Z",
+    "id": "2.4",
+    "contentRevision": "dd5083313d5227ed",
+    "version": "2.4",
+    "publishedAt": "2026-12-26T12:30:51Z",
     "artifacts": [
       {
         "id": "main",
         "filename": "seven_the_executed.zip",
         "format": "zip",
         "download": {
-          "url": "https://github.com/Parsifal000777/the-executed-seven/releases/download/v1.0/seven_the_executed.zip"
+          "url": "https://github.com/Parsifal000777/the-executed-seven/releases/download/v2.4/seven_the_executed.zip"
         },
-        "size": 62088779,
+        "size": 65357168,
         "hashes": {
-          "sha256": "a59344a63b7766bc00d11af1b8b95464621d1e3da6bd176ae7b0e822ea3758f0"
+          "sha256": "dd5083313d5227ed8790091a5a041b83edbbe93c7218720f8781249d6c500310"
         }
       }
     ],
